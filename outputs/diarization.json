@@ -1,0 +1,27 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.25,
+    "speaker": "spk_1"
+  },
+  {
+    "start": 1.5,
+    "end": 4.5,
+    "speaker": "spk_0"
+  },
+  {
+    "start": 3.75,
+    "end": 6.0,
+    "speaker": "spk_2"
+  },
+  {
+    "start": 5.25,
+    "end": 6.75,
+    "speaker": "spk_3"
+  },
+  {
+    "start": 6.0,
+    "end": 7.5,
+    "speaker": "spk_1"
+  }
+]

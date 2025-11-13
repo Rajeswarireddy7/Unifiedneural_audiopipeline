@@ -1,0 +1,12 @@
+numpy
+scipy
+librosa
+soundfile
+scikit-learn
+torch
+whisper
+flask
+flask-cors
+pydub
+tqdm
+speechbrain
